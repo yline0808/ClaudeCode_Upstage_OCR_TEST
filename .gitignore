@@ -1,0 +1,35 @@
+# 환경변수
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# 데이터 파일 (로컬 전용)
+backend/data/expenses.json
+
+# 업로드 파일
+backend/uploads/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code / Playwright
+.claude/
+.playwright-mcp/
